@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package ping_pong.base;
+
+message PingPongRequest {
+  string service = 1;
+}
+
+message PingPongResponse {
+  string message = 1;
+}

@@ -1,0 +1,30 @@
+{
+  "name": "test-proto",
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "gen": "buf generate --path src --output . --template buf.gen.yaml",
+    "tsc-build": "tsc",
+    "lint": "buf lint",
+    "build": "buf build"
+  },
+  "dependencies": {
+    "@bufbuild/buf": "^1.59.0",
+    "@grpc/grpc-js": "^1.14.0",
+    "@nestjs/common": "^11.1.8",
+    "@nestjs/core": "^11.1.8",
+    "@nestjs/microservices": "^11.1.8",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+   "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  }
+}
